@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Desde la Memoria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+    <nav id="mainNav" class="main-nav" role="navigation" aria-label="Menú principal">
+      <a href="#inicio">INICIO</a>
+      <a href="#acerca">ACERCA</a>
+      <a href="#spot">SPOT</a>
+      <a href="#capitulos">CAPÍTULOS</a>
+      <a href="#libro">LIBRO</a>
+      <a href="#equipo">EQUIPO</a>
+      <a href="#equipo">CONTACTO</a>
+    </nav>
+
+    <button id="menuToggle" class="menu-toggle" aria-label="Abrir menú">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <p class="p1">Bienvenidos a</p>
+      <h1 class="typewriter">Desde la Memoria</h1>
+      <p class="p2">Historias que merecen ser contadas</p>
+    </div>
+  </section>
+
+  <section class="acerca-de" id="acerca">
+    <div class="acerca-container">
+      <div class="acerca-card">
+        <h2 class="acerca-title">SOBRE NOSOTROS</h2>
+        <div class="separador"></div>
+        <div class="acerca-texto">
+          <p class="p1">
+            Cada persona guarda un recuerdo que merece ser contado.
+            En "Desde la Memoria" reunimos esas voces: las que han sido ignoradas,
+            interrumpidas o silenciadas.
+          </p>
+          <p class="p2">
+            Aquí, cada historia se convierte en una pieza del relato colectivo de un país entero.
+            Este podcast es un acto de memoria viva, resistencia y humanidad.
+          </p>
+          <p class="p3">
+            Nuestro objetivo es ofrecer un espacio seguro y acogedor donde cada voz pueda ser escuchada.
+            Descubre historias conmovedoras, reflexivas y auténticas que muestran la riqueza de la experiencia humana.
+          </p>
+        </div>
+      </div>
+
+      <div class="acerca-logo">
+        <img src="img/podcast.png" alt="Logo del Podcast" />
+      </div>
+    </div>
+  </section>
+
+  <section class="spot-seccion" id="spot">
+    <div class="spot-container">
+      <div class="spot-video">
+        <img id="spotPortada" src="img/spotportada.png" alt="Spot del Podcast" />
+      </div>
+      <div class="spot-card">
+        <h2>Nuestro Spot</h2>
+        <div class="separador-spot"></div>
+        <p>Descubre un adelanto de historias que normalmente permanecen ocultas. Personas que se atrevieron a hablar y compartir verdades que impactan, conmueven y te hacen reflexionar. Un spot que te deja con ganas de escuchar más.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="capitulos-seccion" id="capitulos">
+    <div class="capitulos-container">
+      <div class="capitulos-titulo">
+        <h2>¿Te gustaría ver más?</h2>
+      </div>
+
+      <div class="capitulo-card">
+        <img src="img/cap1.jpg" alt="cap1">
+        <div class="capitulo-info">
+          <h3>Primer Capítulo</h3>
+          <p>Conoce la historia de una persona que tuvo que dejar su hogar. Descubre sus desafíos, sus pérdidas y los momentos que la hicieron seguir adelante.</p>
+          <a href="https://youtu.be/wXZ3_gLfHas?si=7U1BxA9uOyRbzl6n" target="_blank" class="boton-accion">
+  Ver ahora
+</a>
+
+        </div>
+      </div>
+
+      <div class="capitulo-card">
+        <img src="img/cap2.jpg" alt="cap2">
+        <div class="capitulo-info">
+          <h3>Segundo Capítulo</h3>
+          <p>Sumérgete en relatos que desafían la lógica y el sentido común. Misterios, sucesos inexplicables y encuentros que te pondrán los pelos de punta.</p>
+          <button class="boton-accion">Ver ahora</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="libro-seccion" id="libro">
+    <div class="libro-container">
+      <div class="libro-card">
+        <h2>Libro de Producción</h2>
+        <div class="separador-libro"></div>
+        <p>Explora el detrás de cámaras de nuestro podcast: planeación, guion, investigación, estética visual y todos los procesos creativos que dan vida a cada capítulo. Un recorrido completo por nuestra producción.</p>
+      </div>
+
+      <div class="libro-imagen">
+        <div class="libro-placeholder" id="libroPortada" role="button" tabindex="0" aria-label="Abrir libro de producción">
+          <img src="img/libroportada.png" alt="Portada del Libro">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="equipo" id="equipo">
+    <h2>Nuestro Equipo</h2>
+    <div class="slider-equipo">
+      <button class="flecha left" id="btnPrev" aria-label="Anterior">&#10094;</button>
+      <div class="contenedor-equipo" id="scrollEquipo">
+        <article class="eq-card" tabindex="0" aria-label="Erik Melo">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/erik.png');">
+              <h3 class="card-title">Erik Melo</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>Erik Melo</h3>
+                <p class="card-description">Estudiante de Producción Multimedia, director y productor en "Desde la Memoria". Creo que la vida se trata de ser felices y hacer lo que amamos, y eso es justo lo que estoy haciendo con este proyecto.</p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/percep1')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="eq-card" tabindex="0" aria-label="Camila Labrador">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/cami.png');">
+              <h3 class="card-title">Camila Labrador</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>Camila Labrador</h3>
+                <p class="card-description">Como Co-Productora, apoyo en la organización general y el cumplimiento del presupuesto. Como asistente de dirección, coordino el equipo durante el rodaje y como diseñadora, desarrollo la parte visual de el proyecto, creando la estetica.</p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/cams_lg')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="eq-card" tabindex="0" aria-label="Juan Rodriguez">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/mono.png');">
+              <h3 class="card-title">Juan Rodríguez</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>Juan Rodriguez</h3>
+                <p class="card-description">Diseñador, animador y fotógrafo en "Desde la Memoria". Me gusta construir imágenes que hablen por sí solas, mezclando diseño, movimiento y emoción. Busco que cada proyecto tenga una identidad visual fuerte y un estilo que deje huella.</p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/sebast_rk')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="eq-card" tabindex="0" aria-label="Sofia Peña">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/sofi.png');">
+              <h3 class="card-title">Sofía Peña</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>Sofia Peña</h3>
+                <p class="card-description">Soy diseñadora y directora de arte en "Desde la Memoria". Me encargo del diseño de las publicaciones y del identificador visual. Me apasiona el diseño y seria un placer poder colaborar y trabajar junto a ustedes</p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/_sofii_pc')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="eq-card" tabindex="0" aria-label="David Ardila">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/david.png');">
+              <h3 class="card-title">David Ardila</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>David Ardila</h3>
+                <p class="card-description">Soy parte del departamento de fotografía y asistente de arte del proyecto "Desde la Memoria", donde contribuyo a capturar y dar forma visual a las emociones que habitan en cada historia dando mi toque unico.
+                </p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/juan__ardila__')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="eq-card" tabindex="0" aria-label="Valentina Baron">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/valen.png');">
+              <h3 class="card-title">Valentina Barón</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>Valentina Baron</h3>
+                <p class="card-description">Soy la encargada del diseño web en el proyecto "Desde la Memoria". Me gusta crear paginas web donde puedo darle vida a ideas, cuidando cada detalle para que todo se vea atractivo visualmente </p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/lvalen.s')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="eq-card" tabindex="0" aria-label="Santiago Rodriguez">
+          <div class="eq-inner">
+            <div class="front-page" style="background-image: url('img/santiago.png');">
+              <h3 class="card-title">Santiago Rodríguez</h3>
+            </div>
+            <div class="back-page">
+              <div class="card-content">
+                <h3>Santiago Rodriguez</h3>
+                <p class="card-description">Soy el encargado de la edición y el sonido en "Desde la Memoria". Me gusta agarrar todo el material y convertirlo en algo que realmente se sienta. Disfruto darle ritmo a cada historia y jugar con los detalles para que todo tenga la vibra correcta.</p>
+                <button class="card-button" onclick="window.open('https://www.instagram.com/s_l_kzz')">Redes</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <button class="flecha right" id="btnNext" aria-label="Siguiente">&#10095;</button>
+    </div>
+  </section>
+
+  <section class="socials-section">
+  <div class="socials-wrapper">
+    <div class="socials-card">
+      <div class="social-title-line"></div>
+      <nav class="socials-list">
+
+        <a class="social-item instagram" 
+           href="https://instagram.com/desde_la_memoria?igsh=bTJieWsxdHZoY2Zs" 
+           target="_blank">
+          <img src="img/instagram.png" alt="Instagram" class="social-img">
+        </a>
+
+        <a class="social-item tiktok" 
+           href="https://tiktok.com/@desde_la_memoria?_r=1&_t=ZS-91ofmtdL1VY" 
+           target="_blank">
+          <img src="img/tiktok.png" alt="TikTok" class="social-img">
+        </a>
+
+        <a class="social-item youtube" 
+           href="https://youtube.com/@desdelamemoria?si=ylkkCNM7CFX4wzKe" 
+           target="_blank">
+          <img src="img/youtube.png" alt="YouTube" class="social-img">
+        </a>
+
+        <a class="social-item spotify" 
+           href="https://open.spotify.com/user/31kgvxxyvoerxgqitcwm6nz24qoi?si=bXfcloUERsyOvJGrgJdkNg" 
+           target="_blank">
+          <img src="img/spotify.png" alt="Spotify" class="social-img">
+        </a>
+      </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-card">
+      <div class="wizard-screen active" id="screen1">
+        <h2>¡Déjanos tu comentario!</h2>
+        <textarea id="msg" placeholder="Escribe tu mensaje..." required></textarea>
+        <button class="send-btn">Enviar</button>
+      </div>
+
+      <div class="wizard-screen" id="screen3">
+        <h2>¡Gracias por escribirnos!</h2>
+      </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+    <p class="footer-text">© 2025 Obra Negra - Desde la Memoria</p>
+</footer>
+</main>
+
+<!-- MODALES -->
+<div id="modalSpot" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="cerrar" aria-label="Cerrar">&times;</button>
+  <video id="videoSpot" controls playsinline preload="metadata"></video>
+</div>
+
+<!-- MODAL DEL LIBRO -->
+<div id="modalLibro" class="modal-libro">
+  <div class="modal-libro-contenido">
+
+    <button class="cerrar-libro" id="cerrarLibro">✕</button>
+
+    <iframe id="visorLibro" src="" frameborder="0" allowfullscreen></iframe>
+
+  </div>
+</div>
+
+<!-- MODAL DEL PDF -->
+<div id="modalLibro">
+  <button id="cerrarLibro" class="cerrar-libro">✕</button>
+
+  <div class="pdf-container">
+    <iframe id="visorLibro" src=""></iframe>
+  </div>
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
